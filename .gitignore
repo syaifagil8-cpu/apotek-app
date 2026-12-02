@@ -1,0 +1,33 @@
+# Rahasia
+.env
+.env.*
+!.env.example
+secrets.toml
+
+# Laravel
+vendor/
+node_modules/
+storage/logs/*
+!storage/logs/.gitignore
+bootstrap/cache/*
+!bootstrap/cache/.gitignore
+
+# Python / Streamlit
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Flutter
+.dart_tool/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+local.properties
+
+# Editor / sistem
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
